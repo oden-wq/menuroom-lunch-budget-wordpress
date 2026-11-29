@@ -31,6 +31,8 @@ Enter all prices in the same currency, including drinks and fees you want to com
 
 ## Preview
 
+[Watch the short recorded WordPress demonstration (MP4)](https://github.com/oden-wq/menuroom-lunch-budget-wordpress/releases/download/v1.0.1/demo.mp4). It shows real input changes, calculation and light/dark mode.
+
 ![Desktop calculator](docs/desktop-light.png)
 
 ![Mobile calculator in dark mode](docs/mobile-dark.png)

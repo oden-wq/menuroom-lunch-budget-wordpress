@@ -17,3 +17,7 @@ Reference calculation: 20 days, 8 restaurant lunches at 125.50, 12 packed lunche
 Uninstall/deactivation and reinstall of the same ZIP succeeded; Plugin Check was rerun after reinstall and again reported no errors.
 
 Version 1.0.1: rebuilt and reinstalled exact ZIP after changing output to readonly textarea values. Emoji/flag/HTML-like visitor text tested; no WordPress emoji image fetches or other external requests. All functional/browser checks repeated successfully. Result height adapts to viewport changes.
+
+## Recorded demonstration
+
+`docs/demo.mp4` is a 6.79-second recording of the installed v1.0.1 plugin on the isolated WordPress QA page. Playwright recorded actual input/calculate actions and light/dark preference changes. QA header/navigation were hidden for presentation and surrounding page margins cropped; plugin code and result values were not altered. Final H.264/yuv420p MP4 decoded successfully, and encoded frames at2s and5s were visually inspected. No runtime or ZIP changes accompanied this documentation update.

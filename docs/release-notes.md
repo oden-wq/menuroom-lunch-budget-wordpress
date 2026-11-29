@@ -14,3 +14,5 @@ Related project: [MenuRoom — restaurant menus and lunch inspiration](https://m
 This is a GitHub release, **not** an approved WordPress.org directory listing.
 
 SHA256: `3c149cb7858435bdfc731577c2c973233e9a63de6f6f592a59fc7adb3795ecea`
+
+[Watch the recorded WordPress demo (MP4)](https://github.com/oden-wq/menuroom-lunch-budget-wordpress/releases/download/v1.0.1/demo.mp4).
