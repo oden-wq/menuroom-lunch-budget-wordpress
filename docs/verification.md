@@ -10,8 +10,10 @@
 - Browser fallback used because managed OpenClaw browser tool was unavailable in the worker. **Not** reported as managed-browser or cross-browser testing.
 - GitHub release is separate from WordPress.org directory review. No directory submission/approval claimed here.
 
-Release ZIP SHA256: `3c6ea79a18a3fbb05f6ee7900622025101b3b96216bc514737166eb60df68610`.
+Release ZIP SHA256: `3c149cb7858435bdfc731577c2c973233e9a63de6f6f592a59fc7adb3795ecea`.
 
 Reference calculation: 20 days, 8 restaurant lunches at 125.50, 12 packed lunches at 35.20 = 1,426.40 SEK; difference from all restaurant lunches = 1,083.60 SEK.
 
 Uninstall/deactivation and reinstall of the same ZIP succeeded; Plugin Check was rerun after reinstall and again reported no errors.
+
+Version 1.0.1: rebuilt and reinstalled exact ZIP after changing output to readonly textarea values. Emoji/flag/HTML-like visitor text tested; no WordPress emoji image fetches or other external requests. All functional/browser checks repeated successfully. Result height adapts to viewport changes.

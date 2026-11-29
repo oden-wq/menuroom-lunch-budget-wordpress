@@ -4,7 +4,7 @@ Tags: calculator, planning, shortcode
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: MIT
 License URI: https://opensource.org/license/mit/
 
@@ -47,6 +47,9 @@ No. It is a standalone planning tool, not a connection to a private backend.
 2. Mobile layout in a dark theme.
 
 == Changelog ==
+
+= 1.0.1 =
+* Keep visitor text in readonly result fields so WordPress emoji rendering cannot make external image requests.
 
 = 1.0.0 =
 * Initial standalone WordPress release.

@@ -3,7 +3,7 @@
  * Plugin Name: MenuRoom Lunch Budget
  * Plugin URI: https://github.com/oden-wq/menuroom-lunch-budget-wordpress
  * Description: Compare restaurant and packed lunches using your own prices. No account, API or external requests.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Author: WebFinance
@@ -21,8 +21,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 /** Register the local widget assets. */
 function mrlb_register_assets() {
-	wp_register_style( 'menuroom-lunch-budget', plugins_url( 'assets/widget.css', __FILE__ ), array(), '1.0.0' );
-	wp_register_script( 'menuroom-lunch-budget', plugins_url( 'assets/widget.js', __FILE__ ), array(), '1.0.0', true );
+	wp_register_style( 'menuroom-lunch-budget', plugins_url( 'assets/widget.css', __FILE__ ), array(), '1.0.1' );
+	wp_register_script( 'menuroom-lunch-budget', plugins_url( 'assets/widget.js', __FILE__ ), array(), '1.0.1', true );
 }
 add_action( 'wp_enqueue_scripts', 'mrlb_register_assets' );
 
@@ -52,7 +52,7 @@ function mrlb_render( $atts = array() ) {
 	);
 	ob_start();
 	?>
-<section class="wfp-tool mrlb-tool" aria-label="<?php echo esc_attr__( 'MenuRoom Lunch Budget', 'menuroom-lunch-budget' ); ?>" data-messages="<?php echo esc_attr( wp_json_encode( $messages ) ); ?>">
+<section class="wfp-tool wp-exclude-emoji mrlb-tool" aria-label="<?php echo esc_attr__( 'MenuRoom Lunch Budget', 'menuroom-lunch-budget' ); ?>" data-messages="<?php echo esc_attr( wp_json_encode( $messages ) ); ?>">
 <h3><?php esc_html_e( 'MenuRoom Lunch Budget', 'menuroom-lunch-budget' ); ?></h3>
 <p><?php esc_html_e( 'Enter all prices in the same currency, including drinks and fees you want to compare. This does not retrieve menus or exchange rates.', 'menuroom-lunch-budget' ); ?></p>
 <form>
@@ -63,8 +63,8 @@ function mrlb_render( $atts = array() ) {
 <label><span><?php esc_html_e( 'Currency', 'menuroom-lunch-budget' ); ?></span><select data-field="currency"><option>SEK</option><option>EUR</option><option>USD</option><option>GBP</option><option>DKK</option><option>NOK</option></select></label>
 <div class="wfp-wide wfp-actions"><button type="submit"><?php esc_html_e( 'Calculate', 'menuroom-lunch-budget' ); ?></button><button type="button" data-action="download" disabled><?php esc_html_e( 'Download result', 'menuroom-lunch-budget' ); ?></button></div>
 </form>
-<p class="wfp-error" role="alert" data-error></p>
-<div class="wfp-result"><p role="status" aria-live="polite" data-status><?php esc_html_e( 'Enter your values, then select Calculate.', 'menuroom-lunch-budget' ); ?></p><pre data-result tabindex="0" hidden></pre></div>
+<p class="wfp-error wp-exclude-emoji" role="alert" data-error></p>
+<div class="wfp-result"><p class="wp-exclude-emoji" role="status" aria-live="polite" data-status><?php esc_html_e( 'Enter your values, then select Calculate.', 'menuroom-lunch-budget' ); ?></p><textarea class="wp-exclude-emoji" data-result readonly aria-label="<?php echo esc_attr__( 'Calculated result', 'menuroom-lunch-budget' ); ?>" hidden></textarea></div>
 <noscript><p><?php esc_html_e( 'JavaScript is needed for this local calculator. No inputs are sent to a server.', 'menuroom-lunch-budget' ); ?></p></noscript>
 <?php if ( in_array( strtolower( $atts['show_link'] ), array( 'yes', 'true', '1' ), true ) ) : ?>
 <p><a href="https://menuroom.com/"><?php esc_html_e( 'MenuRoom — restaurant menus and lunch inspiration', 'menuroom-lunch-budget' ); ?></a></p>

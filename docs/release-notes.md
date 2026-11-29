@@ -1,4 +1,4 @@
-## MenuRoom Lunch Budget 1.0.0
+## MenuRoom Lunch Budget 1.0.1
 
 Compare restaurant and packed lunches using your own prices. No account, API or external requests.
 
@@ -13,4 +13,4 @@ Related project: [MenuRoom — restaurant menus and lunch inspiration](https://m
 
 This is a GitHub release, **not** an approved WordPress.org directory listing.
 
-SHA256: `3c6ea79a18a3fbb05f6ee7900622025101b3b96216bc514737166eb60df68610`
+SHA256: `3c149cb7858435bdfc731577c2c973233e9a63de6f6f592a59fc7adb3795ecea`
