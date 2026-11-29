@@ -1,0 +1,20 @@
+{
+  "pageId": 12,
+  "browser": "158.0.8127.37",
+  "checks": [
+    "two independent instances",
+    "attribution off by default and opt-in link correct",
+    "default calculation",
+    "invalid input",
+    "download exact output",
+    "keyboard Enter",
+    "mobile 390px no overflow",
+    "light desktop and dark mobile screenshots",
+    "reload resets state"
+  ],
+  "externalRequests": [],
+  "pageErrors": [],
+  "localBlobDownloads": [
+    "blob:http://127.0.0.1:8766/e5c0f5a4-596f-41b0-b726-7f1dc25f4dcf"
+  ]
+}
