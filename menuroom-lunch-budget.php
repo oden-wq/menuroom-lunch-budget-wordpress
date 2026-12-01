@@ -3,7 +3,7 @@
  * Plugin Name: MenuRoom Lunch Budget
  * Plugin URI: https://github.com/oden-wq/menuroom-lunch-budget-wordpress
  * Description: Compare restaurant and packed lunches using your own prices. No account, API or external requests.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Author: WebFinance
@@ -12,7 +12,7 @@
  * License URI: https://opensource.org/license/mit/
  * Text Domain: menuroom-lunch-budget
  *
- * @package mrlb
+ * @package menuroom_lunch_budget
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -20,11 +20,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /** Register the local widget assets. */
-function mrlb_register_assets() {
-	wp_register_style( 'menuroom-lunch-budget', plugins_url( 'assets/widget.css', __FILE__ ), array(), '1.0.1' );
-	wp_register_script( 'menuroom-lunch-budget', plugins_url( 'assets/widget.js', __FILE__ ), array(), '1.0.1', true );
+function menuroom_lunch_budget_register_assets() {
+	wp_register_style( 'menuroom-lunch-budget', plugins_url( 'assets/widget.css', __FILE__ ), array(), '1.0.2' );
+	wp_register_script( 'menuroom-lunch-budget', plugins_url( 'assets/widget.js', __FILE__ ), array(), '1.0.2', true );
 }
-add_action( 'wp_enqueue_scripts', 'mrlb_register_assets' );
+add_action( 'wp_enqueue_scripts', 'menuroom_lunch_budget_register_assets' );
 
 /**
  * Render an independent local-only calculator.
@@ -32,9 +32,9 @@ add_action( 'wp_enqueue_scripts', 'mrlb_register_assets' );
  * @param array $atts Shortcode attributes.
  * @return string Widget HTML.
  */
-function mrlb_render( $atts = array() ) {
+function menuroom_lunch_budget_render( $atts = array() ) {
 	$atts = shortcode_atts( array( 'show_link' => 'no' ), $atts, 'menuroom_lunch_budget' );
-	mrlb_register_assets();
+	menuroom_lunch_budget_register_assets();
 	wp_enqueue_style( 'menuroom-lunch-budget' );
 	wp_enqueue_script( 'menuroom-lunch-budget' );
 	$messages = array(
@@ -52,7 +52,7 @@ function mrlb_render( $atts = array() ) {
 	);
 	ob_start();
 	?>
-<section class="wfp-tool wp-exclude-emoji mrlb-tool" aria-label="<?php echo esc_attr__( 'MenuRoom Lunch Budget', 'menuroom-lunch-budget' ); ?>" data-messages="<?php echo esc_attr( wp_json_encode( $messages ) ); ?>">
+<section class="wfp-tool wp-exclude-emoji menuroom_lunch_budget-tool" aria-label="<?php echo esc_attr__( 'MenuRoom Lunch Budget', 'menuroom-lunch-budget' ); ?>" data-messages="<?php echo esc_attr( wp_json_encode( $messages ) ); ?>">
 <h3><?php esc_html_e( 'MenuRoom Lunch Budget', 'menuroom-lunch-budget' ); ?></h3>
 <p><?php esc_html_e( 'Enter all prices in the same currency, including drinks and fees you want to compare. This does not retrieve menus or exchange rates.', 'menuroom-lunch-budget' ); ?></p>
 <form>
@@ -73,4 +73,4 @@ function mrlb_render( $atts = array() ) {
 	<?php
 	return ob_get_clean();
 }
-add_shortcode( 'menuroom_lunch_budget', 'mrlb_render' );
+add_shortcode( 'menuroom_lunch_budget', 'menuroom_lunch_budget_render' );

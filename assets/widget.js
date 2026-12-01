@@ -2,7 +2,7 @@
 (() => {
 'use strict';
 function init() {
- document.querySelectorAll('.mrlb-tool').forEach(root=>{
+ document.querySelectorAll('.menuroom_lunch_budget-tool').forEach(root=>{
   if(root.dataset.ready)return;root.dataset.ready='true';
   const form=root.querySelector('form'), output=root.querySelector('[data-result]'), error=root.querySelector('[data-error]'),status=root.querySelector('[data-status]'),download=root.querySelector('[data-action="download"]'),t=JSON.parse(root.dataset.messages);
   const field=k=>form.querySelector('[data-field="'+k+'"]');
